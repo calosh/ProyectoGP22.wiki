@@ -1,8 +1,8 @@
-# Algoritmo Lesk
-
-## Recursos
-### OpeNER
+# Recursos
+## OpeNER
 <p>Es una herramienta para el análisis del Lenguaje.</p>
+### Configuración
+
 Requisitos
 * A mac / linux / unix kind of operating system
 * JRuby 1.7.9+
@@ -66,6 +66,6 @@ Requisitos
     - pos-tagger-server -p 9294
     - kaf2json-server -p 9297
 
-### BabelNet
+## BabelNet
 <p>Es un diccionario enciclopédico Multilingüe.</p>
 1. Configuración
