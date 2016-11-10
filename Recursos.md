@@ -67,5 +67,60 @@ Requisitos
     - kaf2json-server -p 9297
 
 ## BabelNet
-<p>Es un diccionario enciclopédico Multilingüe.</p>
-1. Configuración
+Es un diccionario enciclopédico Multilingüe.
+### Configuración NetBeans
+Requisitos
+* A mac / linux / unix kind of operating system
+* Java 1.7+  ---> Preferencia JDK 1.8+
+* NetBeans o Eclipse ---> Preferencia NetBeans 8+
+
+1.  Descargar los Índices y el Api desde la página de BabelNet
+    
+    1.1. Pagina de BabelNet
+        * http://babelnet.org/download
+
+    1.2. Crear directorio:
+        * mkdir ~/data/babelnet
+        * cd ~/data/babelnet
+
+    1.3.  Extraemos dentro del directorio babelnet los índices.  
+        Se creará una carpeta dentro de babelnet con el nombre de BabelNet-3.6
+        * tar xjvf /home/utpl/Escritorio/Marlon_Viñán_babelnet-3.6-index-bundle.tar
+
+    1.4. Extraemos BabelnetApi
+        * cd ~/Descargas/
+        * unzip BabelNet-API-3.6.1.zip
+
+2.  Descarga de Wordnet
+    * Pagina de WordNet: https://wordnet.princeton.edu/wordnet/download/current-version/
+    * Extraer WordNet-3.0.tar.gz y cambiamos el nombre por wordnet
+
+3. Configuración NetBeans
+    
+    3.1. Crear un proyecto Netbeans
+
+    3.2. Copiar las carpetas config/ y resources/ que se encuentran en el BabelNet-API en nuestro proyecto NetBeans.
+
+    3.3. Agregar todos los .jar que se encuentran en lib/ del BabelNet-API. También agregar el api-3.6.jar que    se encuentra en el BabelNet-API.
+
+        Proyecto-->Propiedades-->Librerías-->Add JAR/Folder-->seleccionar todos los .jar de lib/ y api-3.6.jar
+
+    3.4. Agregar la carpeta config que agregamos al proyecto como carpeta de Configuraciones.
+
+        Proyecto-->Propiedades-->Librerías-->Add JAR/Folder-->seleccionar la carpeta config agregada al proyecto.
+
+### Configuración BabelNet
+
+Dentro de config/
+
+1. Editar el archivo babelnet.var.properties: agregar la ruta de BabelNet y comentar babelnet.key
+
+    \#babelnet.key=your_key
+
+    babelnet.dir=/media/calosh/F862411D6240E1CC/BabelNet-3.6
+
+
+2. Editar el archivo jlt.var.properties y agregar la ruta de wordNet
+
+    jlt.wordnetPrefix=/home/calosh/wordnet
+
